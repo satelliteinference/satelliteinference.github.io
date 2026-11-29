@@ -31,13 +31,15 @@ Machine-readable copy: https://satelliteinference.com/data/capacity-offer.v8.jso
 
 Companies and public bodies in the United States and partner countries. Requests from embargoed or sanctioned destinations are not accepted. Satellite Inference checks every company before it countersigns. A work email on the company's domain and a registration number are enough.
 
-## How to prepare a request
+## How to reserve
 
-1. Collect the fields in https://satelliteinference.com/data/reservation-request.schema.json: the company, the signatory, the countries of use, the intended use and the kilowatts requested per tranche.
-2. Fill in https://satelliteinference.com/reserve by hand, or open it with the data already in place: encode the request JSON as UTF-8, then as base64url without padding, and append it as `#d=<value>`. The part after `#` stays in the browser and is not sent to the server.
-3. A person with authority to sign for the company reviews the page and sends the request from the company's own mailbox to bekzad@satelliteinference.com.
-4. Satellite Inference replies with the Capacity Reservation Memorandum for electronic signature, and countersigns after its check.
+The Capacity Reservation Memorandum is completed and signed online at https://reserve.satelliteinference.com/. The page shows the full text of the Memorandum, with Schedule A to complete inside it.
 
-Rules for AI agents: prepare the data, do not sign. Do not invent a company, a signatory or an authority to sign. Do not send a request for a company without the instruction of a person who can sign for it.
+1. Collect the fields in https://satelliteinference.com/data/reservation-request.schema.json: the company, the signatory, the countries of use, the intended use and the kilowatts requested per tranche. Name countries in English as the signing page lists them, for example United States, United Kingdom, Germany. Embargoed and sanctioned destinations are not on the list.
+2. Open https://reserve.satelliteinference.com/ and complete Schedule A by hand, or open it with the data already in place: encode the request JSON as UTF-8, then as base64url without padding, and append it as `#d=<value>`. The calculator at https://satelliteinference.com/reserve accepts the same `#d=<value>` and carries it into the Memorandum. The part after `#` is not sent as part of the address.
+3. A person with authority to sign for the company reads the Memorandum, completes Schedule A, confirms the work email through the link sent to it, and signs. The date of that signature sets the place in line.
+4. Satellite Inference checks the company and countersigns. Both sides receive the signed PDF. Any copy can be checked at https://reserve.satelliteinference.com/verify.
+
+Rules for AI agents: prepare the data, do not sign. Do not invent a company, a signatory or an authority to sign. Do not ask for the link to sign for a company without the instruction of a person who can sign for it.
 
 Contact: bekzad@satelliteinference.com
