@@ -1,0 +1,20 @@
+{
+  "assetId": "satellite-inference-film-poster",
+  "classification": "RENDERED_CONCEPT_FRAME",
+  "source": "Satellite Inference concept film, 4K Blender render of December 2026, scene B (the cluster), frame 13",
+  "sourceSha256": "db01ef2cf42e37eed41a61059d52389ace99957424adc7c48f722ddf138c3532",
+  "sourceDimensions": [
+    3840,
+    2160
+  ],
+  "webAsset": "/assets/film/satellite-inference-film-poster.webp",
+  "webAssetSha256": "6c7de75412c1691e61dc58f94e5ed225fa5b6720738dac5161261b179f415cea",
+  "webAssetDimensions": [
+    2560,
+    1440
+  ],
+  "modifications": "The frame is scaled to 80% and placed on a 2560 x 1440 canvas, with slightly raised contrast and colour, a dark gradient at the top and the wordmark, title and subtitle added. WebP compression. The same design at 1280 x 720 is the film's YouTube thumbnail.",
+  "film": "https://www.youtube.com/watch?v=--dIR8QPOys",
+  "attribution": "Satellite Inference render. Cloud map by Solar System Scope (solarsystemscope.com), CC BY 4.0; Earth (Blue Marble Next Generation, Black Marble 2016) and stars (Deep Star Maps 2020), NASA.",
+  "relationship": "Concept visualization from Satellite Inference's simulation. The node is a concept design, not flight hardware or flight CAD. NASA and Solar System Scope do not endorse Satellite Inference."
+}

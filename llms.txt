@@ -13,6 +13,7 @@
 ## Program
 
 - [Overview](https://satelliteinference.com/)
+- [Film, 3 min](https://www.youtube.com/watch?v=--dIR8QPOys): concept film made from our simulation, from the orbit and a 1 MW cluster to the 1 GW target
 - [First flight](https://satelliteinference.com/flight)
 - [Roadmap](https://satelliteinference.com/mission)
 - [Economics](https://satelliteinference.com/economics)
