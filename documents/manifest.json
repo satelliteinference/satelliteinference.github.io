@@ -1,6 +1,21 @@
 {
   "schemaVersion": "1.2.0",
-  "asOf": "2026-10-04",
-  "evidenceBoundary": "No public PDF at present. Detailed company and engineering materials are shared directly and are not part of this site.",
-  "documents": []
+  "asOf": "2026-12-22",
+  "evidenceBoundary": "One planning brief for a ground test. Customer data, test results and individual quotations are shared directly.",
+  "documents": [
+    {
+      "id": "orbital-gpu-workload-assessment",
+      "title": "Orbital GPU workload assessment",
+      "filename": "SI_Orbital_GPU_Workload_Assessment_v2.0.pdf",
+      "version": "2.0",
+      "status": "CONCEPT_DOCUMENT",
+      "pageCount": 1,
+      "byteSize": 97886,
+      "sha256": "6deed33c6fe158805cab96a2492dadb245d5b4127ba3e7c338092a55ed270a59",
+      "publishedOn": "2026-12-22",
+      "url": "/documents/SI_Orbital_GPU_Workload_Assessment_v2.0.pdf",
+      "description": "Scope and proposed fixed price for sizing an inference workload on a Jetson AGX Orin developer kit before a flight reservation.",
+      "disclaimer": "This concept document describes a proposed ground assessment. The timing example is illustrative. A written quotation requires confirmation of bench availability and model compatibility. There is no flight qualification or capacity commitment."
+    }
+  ]
 }

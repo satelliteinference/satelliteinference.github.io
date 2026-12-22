@@ -76,7 +76,7 @@
     ]
   },
   "publications": {
-    "publicDocuments": [],
+    "publicDocuments": ["orbital-gpu-workload-assessment"],
     "detailedMaterials": "SHARED_DIRECTLY",
     "whitepaper": "NOT_PUBLIC"
   },

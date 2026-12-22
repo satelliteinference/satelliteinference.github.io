@@ -10,6 +10,9 @@
 - [Reservation page](https://satelliteinference.com/reserve): calculator
 - [Capacity Reservation Memorandum](https://reserve.satelliteinference.com/): the full text, with Schedule A to complete and sign online
 
+## Ground assessment
+- [Orbital GPU workload assessment](https://satelliteinference.com/assessment) describes an optional $12,500 ground test of one inference model. The timing example is illustrative. The test does not reserve orbital capacity or qualify hardware for flight.
+
 ## Government customers
 
 - [For government customers](https://satelliteinference.com/government) covers first-flight GPU-hours, proposed payment after acceptance, Awardable solution video 11-26-4442 and supplier identifiers. A government sign-in is required to view the video at tradewindai.com.
