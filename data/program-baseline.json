@@ -76,7 +76,7 @@
     ]
   },
   "publications": {
-    "publicDocuments": ["orbital-gpu-workload-assessment"],
+    "publicDocuments": ["orbital-gpu-workload-assessment", "orbital-gpu-buying-guide"],
     "detailedMaterials": "SHARED_DIRECTLY",
     "whitepaper": "NOT_PUBLIC"
   },

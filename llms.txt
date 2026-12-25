@@ -10,8 +10,10 @@
 - [Reservation page](https://satelliteinference.com/reserve): calculator
 - [Capacity Reservation Memorandum](https://reserve.satelliteinference.com/): the full text, with Schedule A to complete and sign online
 
-## Ground assessment
-- [Orbital GPU workload assessment](https://satelliteinference.com/assessment) describes an optional $12,500 ground test of one inference model. The timing example is illustrative. The test does not reserve orbital capacity or qualify hardware for flight.
+## First-flight reservations and optional testing
+
+- [Request a quote for orbital GPU time](https://satelliteinference.com/assessment) for 12 or 36 months. Under the proposed terms, recurring fees start after acceptance of the first in-orbit result and signed log. A $12,500 ground assessment is optional and does not reserve orbital capacity or qualify hardware for flight.
+- [Buying guide and workload form](https://satelliteinference.com/documents/SI_Orbital_GPU_Buying_Guide.pdf)
 
 ## Government customers
 

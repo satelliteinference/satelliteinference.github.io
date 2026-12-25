@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.2.0",
-  "asOf": "2026-12-22",
-  "evidenceBoundary": "One planning brief for a ground test. Customer data, test results and individual quotations are shared directly.",
+  "asOf": "2026-12-24",
+  "evidenceBoundary": "Proposed terms for orbital GPU reservations and an optional ground test. Customer data, test results and individual quotations are shared directly.",
   "documents": [
     {
       "id": "orbital-gpu-workload-assessment",
@@ -16,6 +16,20 @@
       "url": "/documents/SI_Orbital_GPU_Workload_Assessment_v2.0.pdf",
       "description": "Scope and proposed fixed price for sizing an inference workload on a Jetson AGX Orin developer kit before a flight reservation.",
       "disclaimer": "This concept document describes a proposed ground assessment. The timing example is illustrative. A written quotation requires confirmation of bench availability and model compatibility. There is no flight qualification or capacity commitment."
+    },
+    {
+      "id": "orbital-gpu-buying-guide",
+      "title": "Reserve GPU time in orbit",
+      "filename": "SI_Orbital_GPU_Buying_Guide.pdf",
+      "version": "1.0",
+      "status": "CONCEPT_DOCUMENT",
+      "pageCount": 3,
+      "byteSize": 167877,
+      "sha256": "914c0b33b909070dbe709adaaa8ae321302b486264686940273d0ce9f51ee2fc",
+      "publishedOn": "2026-12-24",
+      "url": "/documents/SI_Orbital_GPU_Buying_Guide.pdf",
+      "description": "Compare 12- and 36-month terms, see how service starts after acceptance and use the optional worksheet to request a quote. A paid ground test is optional.",
+      "disclaimer": "This concept document describes proposed terms. Flight timing and capacity depend on host approval, integration and financing. The worksheet does not commit funds or reserve capacity."
     }
   ]
 }
